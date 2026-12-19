@@ -14,3 +14,5 @@
 2026 年 12 月 19 日的本地方案复用 TypeSafe AI 评分，按 Claude 及兼容入口各自的协议处理请求。四个入口在模拟命中时均返回 403，模拟模型上游收到 0 次请求。公开包包含方案、协议复核、合成请求样例和验证结果。
 
 [下载 HSGuard 方案包](<HSGuard-Claude内容审计方案（26.12.19）.zip>) · [SHA-256](<HSGuard-Claude内容审计方案（26.12.19）.zip.sha256>)
+
+[HSGuard 完整版（需项目访问权限）](https://github.com/conpera/sub2api/tree/330c1ddc3d9d5190641d5f4178a36ecde5cadd36/docs/claude-headers/HSGuard) 包含前后端源码、原始补丁、协议测试和完整验证记录。[下载完整 ZIP](<https://github.com/conpera/sub2api/blob/330c1ddc3d9d5190641d5f4178a36ecde5cadd36/docs/claude-headers/HSGuard/HSGuard-Claude内容审计完整版（26.12.19）.zip>)
